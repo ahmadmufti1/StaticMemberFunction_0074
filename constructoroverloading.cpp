@@ -37,3 +37,16 @@ void mahasiswa::cetak(){
     cout << "NIM: " << nim << endl;
     cout << "Nama: " << nama << endl;
 }
+//fungsi utama untuk membuat objek mahasiswa dengan berbagai constructor dan menampilkan informasinya
+int main(){
+    mahasiswa mhs1;
+    mahasiswa mhs2(113);
+    mahasiswa mhs3("Rizki Tukang Makan");
+    mahasiswa mhs4(114,"Siti Aminah");
+
+    cout<<"Mahasiswa 1: "; mhs1.cetak();
+    cout<<"Mahasiswa 2: "; mhs2.cetak();
+    cout<<"Mahasiswa 3: "; mhs3.cetak();
+    cout<<"Mahasiswa 4: "; mhs4.cetak();
+    return 0;
+}
