@@ -14,3 +14,8 @@ mahasiswa::mahasiswa(int nim,string nama){
     cout << "NIM: " << nim << endl;
     cout << "Nama: " << nama << endl;
 };
+//fungsi utama
+int main(){
+    mahasiswa mhs(113,"Rizki Tukang Makan");
+    return 0;
+}
