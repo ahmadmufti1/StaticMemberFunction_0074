@@ -18,6 +18,9 @@ class Mahasiswa{
 };
 //inisialisasi atribut static nim
 int Mahasiswa::nim = 10;
+void Mahasiswa::setID(){
+    id = ++nim;
+};
 //definisi method setID untuk mengatur id berdasarkan jumlah mahasiswa yang dibuat
 void Mahasiswa::printAll(){
     cout << "ID: " << id << endl;
