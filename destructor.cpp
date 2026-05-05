@@ -43,3 +43,10 @@ void angka::isiData()
     }
     cout<<endl;
 }
+//fungsi utama untuk membuat objek angka dan mengalokasikan array dinamis, kemudian menghapusnya saat objek dihancurkan
+int main(){
+    angka belajarcpp(3);
+    angka *ptrBeljarcpp = new angka(5);
+    delete ptrBeljarcpp;
+    return 0;
+}
