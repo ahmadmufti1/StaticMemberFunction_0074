@@ -11,3 +11,9 @@ class mahasiswa{
 mahasiswa::mahasiswa(){
     cout << "Constructor dipanggil!" << endl;
 };
+
+//fungsi utama
+int main(){
+    mahasiswa mhs;
+    return 0;
+}
