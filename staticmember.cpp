@@ -24,3 +24,17 @@ void Mahasiswa::printAll(){
     cout << "Nama: " << nama << endl;
     cout<<endl;
 };
+
+//fungsi utama untuk membuat objek mahasiswa dan menampilkan informasi mahasiswa serta nilai nim secara statis
+int main(){
+    Mahasiswa mhs1("Lia Kurnia");
+    mhs1.printAll();
+    Mahasiswa mhs2("Budi Santoso");
+    mhs2.printAll();
+    Mahasiswa mhs3("Siti Aminah");
+    mhs3.printAll();
+    Mahasiswa mhs4("Andi Prasetyo");
+    mhs4.printAll();
+
+    return 0;
+}
