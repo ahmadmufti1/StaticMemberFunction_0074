@@ -11,3 +11,10 @@ class buku{
         return this->judul;
     }
 };
+//fungsi utama
+int main()
+{
+    buku bukunya;
+    cout<<bukunya.setget("Matematika")<<endl;
+    return 0;
+}
